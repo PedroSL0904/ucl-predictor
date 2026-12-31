@@ -4,7 +4,7 @@ Pronóstico probabilístico y simulador del torneo completo de la UEFA Champions
 
 - **Temporada**: 2026-27
 - **Progreso del Torneo**: 54 de 144 partidos computados (Jornada 3 concluida)
-- **Ultima Actualizacion**: `2026-12-29 14:40 UTC`
+- **Ultima Actualizacion**: `2026-12-31 13:59 UTC`
 
 ---
 
